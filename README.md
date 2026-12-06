@@ -2,7 +2,7 @@
 
 This project is a part of the AAI-501 course in the Applied Artificial Intelligence Program at the University of San Diego (USD).
 
-**Project Status: Active**
+**Project Status: Completed**
 
 ## Installation
 1. Clone this repository: `git clone https://github.com/usd-tenaalshaikhli/AAI501-Team3-Ecommerce-Churn.git`
